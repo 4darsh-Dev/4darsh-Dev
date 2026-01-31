@@ -1,6 +1,6 @@
 # Hi, I'm Adarsh Maurya 👋
 
-📍 India | 🚀 Full Stack Developer & AI Engineer | 💼 Founder @ Solve-Ease
+📍 India | 🚀 Full Stack Developer & AI Engineer | 💼 Co-Founder @ Solve-Ease
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -15,12 +15,14 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=4darsh-dev&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/4darsh-Dev)
 [![WakaTime](https://wakatime.com/badge/user/018be8fd-24ab-429f-beef-29d360969b37.svg)](https://wakatime.com/@018be8fd-24ab-429f-beef-29d360969b37)
+[![GitHub followers](https://img.shields.io/github/followers/4darsh-Dev?label=Followers&style=social)](https://github.com/4darsh-Dev?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/4darsh-Dev?label=Stars&style=social)](https://github.com/4darsh-Dev)
 
 Building production-grade AI solutions and full-stack platforms. Passionate about agentic AI systems, blockchain technology, and creating tools that solve real-world problems. After building multiple successful projects spanning AI/ML, web3, and enterprise platforms, I'm focused on pushing the boundaries of what's possible with LLMs and autonomous agents.
 
 ## 🍭 Featured Project
 
-**QIXR** (closed source) – High-performance home services platform with integrated payment gateways, real-time analytics, and complete DevOps automation. Full-stack solution handling thousands of service bookings with seamless UX.
+**[Ayra](https://github.com/4darsh-Dev/Ayra)** – Private, emotionally-aware AI companion built with LangGraph, streaming voice pipeline, and agentic workflows. Voice-first interaction with persistent memory and natural conversation capabilities.
 
 ## 🚀 Current Projects
 
@@ -44,13 +46,13 @@ Building production-grade AI solutions and full-stack platforms. Passionate abou
 
 - 🌳 **[SeedSociety](https://github.com/4darsh-Dev/SeedSociety)** - Gamified tree plantation platform combining AI monitoring and blockchain verification for environmental impact tracking.
 
-- 📄 **[AutoDoc](https://github.com/4darsh-Dev/AutoDoc_DUHACKS4)** - Automated official document management system with AI verification, blockchain storage via IPFS, and RBAC for authorities.
+- 📄 **[AutoDoc](https://github.com/4darsh-Dev/AutoDoc_DUHACKS4)** - Automated official document management system with AI verification, blockchain storage via IPFS, and RBAC for authorities. **Winner at East India Blockchain Summit, IIT Kharagpur**
 
 ### Closed Source
 
-- 🏠 **QIXR Platform** - End-to-end home services marketplace with Stripe integration, real-time booking management, analytics dashboard, and CI/CD pipeline on AWS infrastructure.
+- 🧠 **[Mridu AI](https://mridu-ai.com)** - Advanced AI-powered platform leveraging cutting-edge language models and intelligent automation. Production-ready solution with enterprise-grade architecture.
 
-- 🎨 **International Artist Portfolio** - Next.js powered portfolio platform for professional artists with Stripe payment integration, responsive design, and optimized media galleries.
+- 🏠 **QIXR Platform** - End-to-end home services marketplace with Stripe integration, real-time booking management, analytics dashboard, and CI/CD pipeline on AWS infrastructure.
 
 ## 📖 Latest Blog Posts
 
@@ -64,12 +66,30 @@ Building production-grade AI solutions and full-stack platforms. Passionate abou
 
 ## 🏆 Recognition & Achievements
 
-- 🥇 **Multiple Hackathon Wins** - DUHACKS 4.0, HackJNU 3.0, HackHazards, AlgoArena
-- 🌟 **GSSoC'24 Contributor** - Open source contributions to major projects
-- 🎯 **21+ Stars on CogniGaurd** - Dark pattern detection project gaining traction
-- 📚 **Active Technical Writer** - Regular contributor at [solveease.tech](https://solveease.tech)
-- 💼 **Founder @ Solve-Ease** - Building AI-powered solutions for real-world problems
-- 🎓 **University Projects** - Multiple successful collaborations with Keshav Mahavidyala
+### 🥇 Hackathon Victories
+
+- **🏆 IIT Delhi Tryst 2025 - Cube of Innovation (1st Place)** - March 2025  
+  First place with **EduGamix Solution** - Gamified & Personalized Learning Platform
+
+- **🥉 IIM Ahmedabad Empower Hackathon (2nd Runner-Up)** - March 2025  
+  Secured third place with **Drone and ML powered solution** for automated orchard management
+
+- **🏆 East India Blockchain Summit at IIT Kharagpur (Winner)** - Feb 2025  
+  Awarded for **AutoDoc Project** using Blockchain and ZkProofs for secure document verification
+
+- **🥈 HackCBS 7.0 by Major League Hacking (1st Runner-Up)** - Nov 2024  
+  Secured second place with **OrchardEyes solution** using drones and AI for orchard monitoring
+
+### 🌟 Open Source Leadership
+
+- **GSSoC'24 & GSSoC'25 Project Maintainer** - Leading and mentoring contributors in major open source programs
+- **21+ Stars on CogniGaurd** - Dark pattern detection project gaining traction in the community
+
+### 📚 Technical Contributions
+
+- **Active Technical Writer** - Regular contributor at [solveease.tech](https://solveease.tech)
+- **Co-Founder @ Solve-Ease** - Building AI-powered solutions for real-world problems
+- **University Collaborations** - Multiple successful projects with Keshav Mahavidyala
 
 ## 💻 What I'm Working On
 
@@ -86,13 +106,14 @@ Building production-grade AI solutions and full-stack platforms. Passionate abou
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=4darsh-dev&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=4darsh-Dev&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=94b4a4&text_color=FFFFFF" alt="Top Languages" />
+</p>
+
 ## 🤝 Connect
 
 <a href="https://linkedin.com/in/adarsh-maurya-dev/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://twitter.com/4darsh_Dev" target="_blank"><img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
 <a href="https://www.youtube.com/@adarshgeekslab" target="_blank"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="https://leetcode.com/4darsh-dev" target="_blank"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-<a href="https://www.hackerrank.com/Adarsh99" target="_blank"><img src="https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
 <a href="https://kaggle.com/adarshm09" target="_blank"><img src="https://img.shields.io/badge/-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 <a href="https://instagram.com/its_adarsh.me" target="_blank"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
